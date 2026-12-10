@@ -62,28 +62,14 @@ My focus is on clean code, thoughtful design, responsive layouts, and meaningful
 
 ---
 
-## `04` / SELECTED PROJECTS
+## `04` / FEATURED PROJECTS
 
-### ⚡ TechWebby
-A personal IT brand focused on programming, technology, and innovation.
+\<p align="center">   \<samp>✦ THINGS I'VE BUILT ✦\</samp> \</p>
 
-### 🎓 Mentora
-An online education platform designed to support learning and development.
+\<table width="100%">   \<tr>     \<td width="50%" valign="top">       \<h3>⚡ TechWebby\</h3>       \<p>A personal IT brand focused on programming, technology, and innovation.\</p>       \<img src="[https://img.shields.io/badge/IT%20BRAND-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/IT%20BRAND-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>     \<td width="50%" valign="top">       \<h3>🎓 Mentora\</h3>       \<p>An online education platform designed to make learning more accessible.\</p>       \<img src="[https://img.shields.io/badge/EDUCATION-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/EDUCATION-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>🎮 TileRush\</h3>       \<p>An interactive browser game built for entertainment and engagement.\</p>       \<img src="[https://img.shields.io/badge/GAME-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/GAME-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>     \<td width="50%" valign="top">       \<h3>🥗 Caloriyaly\</h3>       \<p>A nutrition and calorie tracking project with a clean user interface.\</p>       \<img src="[https://img.shields.io/badge/HEALTH%20%26%20FITNESS-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/HEALTH%20%26%20FITNESS-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>🛍️ Cara\</h3>       \<p>A modern e-commerce clothing website with a responsive shopping interface.\</p>       \<img src="[https://img.shields.io/badge/E--COMMERCE-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/E--COMMERCE-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>     \<td width="50%" valign="top">       \<h3>⌨️ TezHarf\</h3>       \<p>A typing practice application to improve typing speed and accuracy.\</p>       \<img src="[https://img.shields.io/badge/PRODUCTIVITY-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/PRODUCTIVITY-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>🎯 FocusDay\</h3>       \<p>A daily planning tool for organizing tasks, managing time, and building discipline.\</p>       \<img src="[https://img.shields.io/badge/TASK%20MANAGEMENT-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/TASK%20MANAGEMENT-55E6A5?style=flat-square\&labelColor=0D1117)" />     \</td>     \<td width="50%" valign="top">       \<h3>🚀 More Projects\</h3>       \<p>Exploring new ideas, building experiments, and continuously improving.\</p>       \<a href="[https://github.com/QalandarovShokhjahon?tab=repositories](https://github.com/QalandarovShokhjahon?tab=repositories)">         \<img src="[https://img.shields.io/badge/EXPLORE%20REPOSITORIES-55E6A5?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/EXPLORE%20REPOSITORIES-55E6A5?style=flat-square\&labelColor=0D1117)" />       \</a>     \</td>   \</tr> \</table>
 
-### 🎮 TileRush
-An interactive browser-based game project.
+\<p align="center">   \<i>Every project is another step forward.\</i> \</p>
 
-### 🥗 Caloriyaly
-A nutrition and calorie tracking web project.
-
-### 🛍️ Cara
-A modern e-commerce clothing store with a responsive shopping interface.
-
-### ⌨️ TezHarf
-A typing practice web application designed to help users improve their typing speed and accuracy.
-
-### 🎯 FocusDay
-A productivity and daily planning application that helps users organize tasks, manage time, and build better habits.
 
 <p align="center">
   <a href="https://github.com/QalandarovShokhjahon?tab=repositories">
