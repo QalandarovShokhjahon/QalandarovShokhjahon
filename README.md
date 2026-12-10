@@ -166,20 +166,6 @@ I believe great frontend development is about more than making things look good.
   <samp>BUILDING IDEAS INTO DIGITAL EXPERIENCES.</samp>
 </p>
 
-
----
-
-<p align="center">
-  <a href="https://github.com/QalandarovShokhjahon?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00E599?style=for-the-badge&logo=github&logoColor=0D1117" />
-  </a>
-</p>
-
-<p align="center">
-  <samp>BUILDING IDEAS INTO DIGITAL EXPERIENCES.</samp>
-</p>
-
-
 ---
 
 ## 05 / GITHUB ANALYTICS
