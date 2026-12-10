@@ -150,11 +150,6 @@ I believe great frontend development is about more than making things look good.
   </tr>
 </table>
 
-<p align="center">
-  <samp>DESIGNED TO SOLVE PROBLEMS. BUILT TO CREATE EXPERIENCES.</samp>
-</p>
-
----
 
 <p align="center">
   <a href="https://github.com/QalandarovShokhjahon?tab=repositories">
