@@ -175,9 +175,31 @@ I believe great frontend development is about more than making things look good.
 
 ## 06 / LET'S CONNECT
 
-<div align="center">
+<h2 align="left">06 / LET'S CONNECT</h2>
 
-**Have an idea? Let's build something meaningful.**
+<p align="center">
+  <samp>HAVE AN IDEA? LET'S BUILD SOMETHING MEANINGFUL.</samp>
+</p>
+
+<p align="center">
+  <a href="mailto:shokhjahonqalandarov@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-00E599?style=for-the-badge&logo=gmail&logoColor=black" />
+  </a>
+  <a href="https://t.me/dev_ake">
+    <img src="https://img.shields.io/badge/TELEGRAM-00E599?style=for-the-badge&logo=telegram&logoColor=black" />
+  </a>
+  <a href="https://github.com/QalandarovShokhjahon">
+    <img src="https://img.shields.io/badge/GITHUB-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
+
+<hr/>
+
+<p align="center">
+  <samp>BUILD. CREATE. INNOVATE.</samp>
+  <br/>
+  <sub>Turning ideas into digital experiences.</sub>
+</p>
 
 <br/>
 
