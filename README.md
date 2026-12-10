@@ -64,49 +64,27 @@ My focus is on clean code, thoughtful design, responsive layouts, and meaningful
 
 ## `04` / SELECTED PROJECTS
 
-| PROJECT | DESCRIPTION |
-|:---|:---|
-| **TechWebby** | Personal IT and technology brand. |
-| **Mentora** | Online education platform. |
-| **TileRush** | Interactive browser game. |
-| **Caloriyaly** | Nutrition and calorie tracking project. |
-| **Cara** | Modern e-commerce website. |
-| **Figma Portfolio** | Figma design implementation using HTML and CSS. |
+### ⚡ TechWebby
+A personal IT brand focused on programming, technology, and innovation.
 
-Explore my repositories: [GitHub Projects](https://github.com/QalandarovShokhjahon?tab=repositories)
+### 🎓 Mentora
+An online education platform designed to support learning and development.
 
----
+### 🎮 TileRush
+An interactive browser-based game project.
 
-## `05` / GITHUB ANALYTICS
+### 🥗 Caloriyaly
+A nutrition and calorie tracking web project.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=QalandarovShokhjahon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55E6A5&icon_color=55E6A5&text_color=FFFFFF&ring_color=55E6A5)
+### 🛍️ Cara
+A modern e-commerce clothing store with a responsive shopping interface.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=QalandarovShokhjahon&layout=compact&hide_border=true&bg_color=0D1117&title_color=55E6A5&text_color=FFFFFF)
+### ⌨️ TezHarf
+A typing practice web application designed to help users improve their typing speed and accuracy.
 
-![GitHub Streak](https://streak-stats.demolab.com?user=QalandarovShokhjahon&hide_border=true&background=0D1117&ring=55E6A5&fire=55E6A5&currStreakLabel=55E6A5&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888)
-
----
-
-## `06` / LET'S CONNECT
+### 🎯 FocusDay
+A productivity and daily planning application that helps users organize tasks, manage time, and build better habits.
 
 <p align="center">
-  <a href="mailto:shokhjahonqalandarov@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-55E6A5?style=for-the-badge&logo=gmail&logoColor=0D1117" />
-  </a>
-  <a href="https://t.me/dev_ake">
-    <img src="https://img.shields.io/badge/TELEGRAM-55E6A5?style=for-the-badge&logo=telegram&logoColor=0D1117" />
-  </a>
-  <a href="https://github.com/QalandarovShokhjahon">
-    <img src="https://img.shields.io/badge/GITHUB-55E6A5?style=for-the-badge&logo=github&logoColor=0D1117" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=55E6A5" />
-  <br/>
-  <b>BUILD. CREATE. INNOVATE.</b>
-  <br/>
-  <sub>Turning ideas into digital experiences.</sub>
-</p>
+  <a href="https://github.com/QalandarovShokhjahon?tab=repositories">
+    <img src="https://img.shields.io
