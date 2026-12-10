@@ -65,78 +65,94 @@ I believe great frontend development is about more than making things look good.
 ---
 
 
-## `04` / FEATURED PROJECTS
 
-<p align="center">
+<h2 align="left">04 / FEATURED PROJECTS</h2>
+
+<p align="left">
   <samp>SELECTED WORK · PERSONAL PROJECTS · DIGITAL PRODUCTS</samp>
 </p>
 
-<p align="center">
-  A collection of digital products and web experiences I've designed and developed.
+<p align="left">
+  A selection of digital experiences, tools, and products I've built.
 </p>
 
----
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01. TechWebby</h3>
+      <p><strong>Personal IT Brand</strong></p>
+      <p>A technology brand focused on programming, innovation, and sharing useful tech-related content.</p>
+      <img src="https://img.shields.io/badge/BRANDING-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-00E599?style=flat-square" />
+      <p><a href="YOUR_TECHWEBBY_REPO_URL">↗ View Project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02. Mentora</h3>
+      <p><strong>Online Learning Platform</strong></p>
+      <p>An educational platform designed to make learning more accessible and support personal growth.</p>
+      <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/WEB_PLATFORM-00E599?style=flat-square" />
+      <p><a href="YOUR_MENTORA_REPO_URL">↗ View Project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03. TileRush</h3>
+      <p><strong>Interactive Browser Game</strong></p>
+      <p>A browser-based game focused on interactive gameplay and an engaging user experience.</p>
+      <img src="https://img.shields.io/badge/GAMING-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/INTERACTIVE_UI-00E599?style=flat-square" />
+      <p><a href="YOUR_TILERUSH_REPO_URL">↗ View Project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04. Caloriyaly</h3>
+      <p><strong>Nutrition & Calorie Tracking</strong></p>
+      <p>A web application focused on nutrition and calorie tracking with a clean user interface.</p>
+      <img src="https://img.shields.io/badge/HEALTH-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/WEB_APP-00E599?style=flat-square" />
+      <p><a href="YOUR_CALORIYALY_REPO_URL">↗ View Project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05. Cara</h3>
+      <p><strong>E-commerce Website</strong></p>
+      <p>A modern online clothing store with a responsive shopping interface and product-focused design.</p>
+      <img src="https://img.shields.io/badge/ECOMMERCE-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/WEB_DESIGN-00E599?style=flat-square" />
+      <p><a href="YOUR_CARA_REPO_URL">↗ View Project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06. TezHarf</h3>
+      <p><strong>Typing Practice Application</strong></p>
+      <p>A typing practice platform designed to help users improve their typing speed and accuracy.</p>
+      <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
+      <p><a href="YOUR_TEZHARF_REPO_URL">↗ View Project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>07. FocusDay</h3>
+      <p><strong>Productivity & Daily Planner</strong></p>
+      <p>A planning application that helps users organize tasks, manage time, and build consistent habits.</p>
+      <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
+      <img src="https://img.shields.io/badge/TASK_MANAGEMENT-00E599?style=flat-square" />
+      <p><a href="YOUR_FOCUSDAY_REPO_URL">↗ View Project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>08. More Projects</h3>
+      <p><strong>Explore My Work</strong></p>
+      <p>More experiments, creative ideas, and projects are available in my GitHub repositories.</p>
+      <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-00E599?style=flat-square" />
+      <p><a href="https://github.com/QalandarovShokhjahon?tab=repositories">↗ Explore Repositories</a></p>
+    </td>
+  </tr>
+</table>
 
-### 01. TechWebby
-**Personal IT Brand**
-
-A personal technology brand focused on programming, innovation, and sharing useful tech-related content.
-
-`BRANDING` `WEB DEVELOPMENT`
-
----
-
-### 02. Mentora
-**Online Learning Platform**
-
-An online education platform built to make learning more accessible and help people grow their skills.
-
-`EDUCATION` `WEB PLATFORM`
-
----
-
-### 03. TileRush
-**Interactive Browser Game**
-
-A browser-based game focused on interactive gameplay and an engaging user experience.
-
-`GAMING` `INTERACTIVE UI`
-
----
-
-### 04. Caloriyaly
-**Nutrition & Calorie Tracking**
-
-A web project focused on nutrition and calorie tracking, with an interface designed for a simple user experience.
-
-`HEALTH & FITNESS` `WEB APPLICATION`
-
----
-
-### 05. Cara
-**E-commerce Platform**
-
-A modern online clothing store featuring a responsive shopping interface and product-focused design.
-
-`E-COMMERCE` `RESPONSIVE UI`
-
----
-
-### 06. TezHarf
-**Typing Practice Application**
-
-A typing practice platform designed to help users improve their typing speed, accuracy, and overall keyboard skills.
-
-`PRODUCTIVITY` `EDUCATION`
-
----
-
-### 07. FocusDay
-**Productivity & Daily Planning**
-
-A daily planning application that helps users organize tasks, manage their time, and build better habits through structured routines.
-
-`PRODUCTIVITY` `TASK MANAGEMENT`
+<p align="center">
+  <samp>DESIGNED TO SOLVE PROBLEMS. BUILT TO CREATE EXPERIENCES.</samp>
+</p>
 
 ---
 
