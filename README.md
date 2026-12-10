@@ -1,87 +1,112 @@
-# Hi, I'm Shokhjahon Qalandarov 👋
+![Header](https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A12,50:0D3B26,100:55E6A5&text=SHOKHJAHON%20QALANDAROV&fontColor=FFFFFF&fontSize=38&fontAlignY=42&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descSize=15&descAlignY=62&animation=fadeIn)
 
-### Frontend Developer | React Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=55E6A5&center=true&vCenter=true&width=600&lines=Building+modern+web+experiences.;Turning+ideas+into+reality.;Writing+clean+and+maintainable+code." alt="Typing SVG" />
+</p>
 
-I build modern, responsive, and user-friendly web applications with a strong focus on clean design, functionality, and user experience.
-
-I enjoy transforming creative ideas and Figma designs into real-world web experiences.
-
----
-
-## 👨‍💻 About Me
-
-- 💻 Frontend Developer focused on modern web development.
-- ⚛️ Building complete web projects with React.
-- 🎨 Experienced in converting Figma designs into responsive websites.
-- 📱 Passionate about responsive design and clean user interfaces.
-- 🚀 Constantly improving my skills and building new projects.
-- 🤝 Open to freelance opportunities and collaborations.
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Frontend%20Development-55E6A5?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/STATUS-Open%20to%20Freelance-55E6A5?style=for-the-badge&labelColor=0D1117" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## `01` / ABOUT ME
 
-### Frontend Development
+```javascript
+const developer = {
+  name: "Shokhjahon Qalandarov",
+  role: "Frontend Developer",
+  location: "Navoiy, Uzbekistan",
+  technologies: ["JavaScript", "React", "Tailwind CSS"],
+  interests: ["Web Development", "UI/UX", "Technology"],
+  currentlyBuilding: "Modern web applications",
+  openTo: ["Freelance", "Collaborations"]
+};
+```
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,react](https://skillicons.dev/icons?i=html,css,js,tailwind,react)" /> \</p>
+I build modern, responsive, and user-friendly web experiences.
 
-### Tools & Technologies
+I enjoy transforming Figma designs into functional interfaces and developing complete frontend projects with React.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" /> \</p>
-
----
-
-## 🚀 Featured Projects
-
-### TechWebby
-
-My personal IT brand focused on programming, technology, and innovation.
-
-### Mentora
-
-An educational platform project.
-
-### TileRush
-
-A browser-based game project.
-
-### Caloriyaly
-
-A web project focused on calorie and nutrition tracking.
-
-### Cara
-
-An e-commerce website with a modern shopping interface.
-
-### Figma Portfolio
-
-A frontend implementation of a Figma portfolio design using HTML and CSS.
+My focus is on clean code, thoughtful design, responsive layouts, and meaningful user experiences.
 
 ---
 
-## 💼 What I Can Do
+## `02` / TECH ARSENAL
 
-- Responsive landing pages
-- Business and portfolio websites
-- Figma to HTML/CSS conversion
-- React web applications
-- E-commerce frontend development
-- Modern and responsive user interfaces
+**Frontend Development**
 
----
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=55E6A5)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=55E6A5)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=55E6A5)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=55E6A5)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=55E6A5)
 
-## 📊 GitHub Statistics
+**Tools & Workflow**
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=QalandarovShokhjahon&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=QalandarovShokhjahon\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=QalandarovShokhjahon&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=QalandarovShokhjahon\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
----
-
-## 📫 Let's Connect
-
-\<p align="left">   \<a href="mailto\:shokhjahonqalandarov\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://t.me/dev_ake](https://t.me/dev_ake)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />   \</a>   \<a href="[https://github.com/QalandarovShokhjahon](https://github.com/QalandarovShokhjahon)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=55E6A5)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=55E6A5)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=55E6A5)
+![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=55E6A5)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Always learning. Always building. Always improving.\</b>
-\</p>
+## `03` / WHAT I DO
+
+- Develop responsive websites and landing pages.
+- Build frontend applications with React.
+- Convert Figma designs into functional websites.
+- Create modern e-commerce interfaces.
+- Develop clean and user-friendly web experiences.
+
+---
+
+## `04` / SELECTED PROJECTS
+
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| **TechWebby** | Personal IT and technology brand. |
+| **Mentora** | Online education platform. |
+| **TileRush** | Interactive browser game. |
+| **Caloriyaly** | Nutrition and calorie tracking project. |
+| **Cara** | Modern e-commerce website. |
+| **Figma Portfolio** | Figma design implementation using HTML and CSS. |
+
+Explore my repositories: [GitHub Projects](https://github.com/QalandarovShokhjahon?tab=repositories)
+
+---
+
+## `05` / GITHUB ANALYTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=QalandarovShokhjahon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55E6A5&icon_color=55E6A5&text_color=FFFFFF&ring_color=55E6A5)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=QalandarovShokhjahon&layout=compact&hide_border=true&bg_color=0D1117&title_color=55E6A5&text_color=FFFFFF)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=QalandarovShokhjahon&hide_border=true&background=0D1117&ring=55E6A5&fire=55E6A5&currStreakLabel=55E6A5&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888)
+
+---
+
+## `06` / LET'S CONNECT
+
+<p align="center">
+  <a href="mailto:shokhjahonqalandarov@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-55E6A5?style=for-the-badge&logo=gmail&logoColor=0D1117" />
+  </a>
+  <a href="https://t.me/dev_ake">
+    <img src="https://img.shields.io/badge/TELEGRAM-55E6A5?style=for-the-badge&logo=telegram&logoColor=0D1117" />
+  </a>
+  <a href="https://github.com/QalandarovShokhjahon">
+    <img src="https://img.shields.io/badge/GITHUB-55E6A5?style=for-the-badge&logo=github&logoColor=0D1117" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=55E6A5" />
+  <br/>
+  <b>BUILD. CREATE. INNOVATE.</b>
+  <br/>
+  <sub>Turning ideas into digital experiences.</sub>
+</p>
