@@ -175,8 +175,6 @@ I believe great frontend development is about more than making things look good.
 
 ## 06 / LET'S CONNECT
 
-<h2 align="left">06 / LET'S CONNECT</h2>
-
 <p align="center">
   <samp>HAVE AN IDEA? LET'S BUILD SOMETHING MEANINGFUL.</samp>
 </p>
@@ -202,7 +200,3 @@ I believe great frontend development is about more than making things look good.
 </p>
 
 <br/>
-
-[![EMAIL](https://img.shields.io/badge/EMAIL-00FF88?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:shokhjahonqalandarov@gmail.com)
-[![TELEGRAM](https://img.shields.io/badge/TELEGRAM-00FF88?style=for-the-badge&logo=telegram&logoColor=000000)](https://t.me/dev_ake)
-[![GITHUB](https://img.shields.io/badge/GITHUB-00FF88?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Qaland
