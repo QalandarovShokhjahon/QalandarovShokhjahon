@@ -122,7 +122,11 @@ I believe great frontend development is about more than making things look good.
       <p>A web application focused on nutrition and calorie tracking with a clean user interface.</p>
       <img src="https://img.shields.io/badge/HEALTH-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_APP-00E599?style=flat-square" />
-      <p><a href="YOUR_CALORIYALY_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
   </tr>
   <tr>
