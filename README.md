@@ -220,11 +220,3 @@ I believe great frontend development is about more than making things look good.
 </p>
 
 <hr/>
-
-<p align="center">
-  <samp>BUILD. CREATE. INNOVATE.</samp>
-  <br/>
-  <sub>Turning ideas into digital experiences.</sub>
-</p>
-
-<br/>
