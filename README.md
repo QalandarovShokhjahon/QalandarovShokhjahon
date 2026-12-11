@@ -97,7 +97,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_PLATFORM-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/mentora">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -111,7 +111,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/GAMING-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/INTERACTIVE_UI-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/tilerush-game">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -123,7 +123,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/HEALTH-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_APP-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/caloriyaly.uz-clone">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -137,7 +137,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/ECOMMERCE-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_DESIGN-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/cara">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -149,7 +149,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/tezharf">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -163,7 +163,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/TASK_MANAGEMENT-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/focusday-app">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -174,7 +174,7 @@ I believe great frontend development is about more than making things look good.
       <p>More experiments, creative ideas, and projects are available in my GitHub repositories.</p>
       <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon?tab=repositories">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
