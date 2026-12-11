@@ -173,7 +173,11 @@ I believe great frontend development is about more than making things look good.
       <p><strong>Explore My Work</strong></p>
       <p>More experiments, creative ideas, and projects are available in my GitHub repositories.</p>
       <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-00E599?style=flat-square" />
-      <p><a href="https://github.com/QalandarovShokhjahon?tab=repositories">↗ Explore Repositories</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
   </tr>
 </table>
