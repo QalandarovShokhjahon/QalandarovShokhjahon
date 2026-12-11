@@ -85,7 +85,7 @@ I believe great frontend development is about more than making things look good.
       <img src="https://img.shields.io/badge/BRANDING-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-00E599?style=flat-square" />
       <p>
-  <a href="YOUR_PROJECT_REPO_URL">
+  <a href="https://github.com/QalandarovShokhjahon/techwebby-official">
     <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
