@@ -193,19 +193,6 @@ I believe great frontend development is about more than making things look good.
 
 <div align="center">
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=QalandarovShokhjahon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D68F&icon_color=00D68F&text_color=E6EDF3"
-    height="165"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=QalandarovShokhjahon&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D68F&text_color=E6EDF3"
-    height="165"
-    alt="Top Languages"
-  />
-</p>
-
 <br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=QalandarovShokhjahon&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=FFFFFF&dates=888888" />
