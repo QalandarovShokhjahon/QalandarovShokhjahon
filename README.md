@@ -84,7 +84,11 @@ I believe great frontend development is about more than making things look good.
       <p>A technology brand focused on programming, innovation, and sharing useful tech-related content.</p>
       <img src="https://img.shields.io/badge/BRANDING-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-00E599?style=flat-square" />
-      <p><a href="YOUR_TECHWEBBY_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
     <td width="50%" valign="top">
       <h3>02. Mentora</h3>
@@ -92,7 +96,11 @@ I believe great frontend development is about more than making things look good.
       <p>An educational platform designed to make learning more accessible and support personal growth.</p>
       <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_PLATFORM-00E599?style=flat-square" />
-      <p><a href="YOUR_MENTORA_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
   </tr>
   <tr>
@@ -102,7 +110,11 @@ I believe great frontend development is about more than making things look good.
       <p>A browser-based game focused on interactive gameplay and an engaging user experience.</p>
       <img src="https://img.shields.io/badge/GAMING-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/INTERACTIVE_UI-00E599?style=flat-square" />
-      <p><a href="YOUR_TILERUSH_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
     <td width="50%" valign="top">
       <h3>04. Caloriyaly</h3>
@@ -120,7 +132,11 @@ I believe great frontend development is about more than making things look good.
       <p>A modern online clothing store with a responsive shopping interface and product-focused design.</p>
       <img src="https://img.shields.io/badge/ECOMMERCE-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/WEB_DESIGN-00E599?style=flat-square" />
-      <p><a href="YOUR_CARA_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
     <td width="50%" valign="top">
       <h3>06. TezHarf</h3>
@@ -128,7 +144,11 @@ I believe great frontend development is about more than making things look good.
       <p>A typing practice platform designed to help users improve their typing speed and accuracy.</p>
       <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/EDUCATION-00E599?style=flat-square" />
-      <p><a href="YOUR_TEZHARF_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
   </tr>
   <tr>
@@ -138,7 +158,11 @@ I believe great frontend development is about more than making things look good.
       <p>A planning application that helps users organize tasks, manage time, and build consistent habits.</p>
       <img src="https://img.shields.io/badge/PRODUCTIVITY-00E599?style=flat-square" />
       <img src="https://img.shields.io/badge/TASK_MANAGEMENT-00E599?style=flat-square" />
-      <p><a href="YOUR_FOCUSDAY_REPO_URL">↗ View Project</a></p>
+      <p>
+  <a href="YOUR_PROJECT_REPO_URL">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
     </td>
     <td width="50%" valign="top">
       <h3>08. More Projects</h3>
