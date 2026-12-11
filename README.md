@@ -218,5 +218,3 @@ I believe great frontend development is about more than making things look good.
     <img src="https://img.shields.io/badge/GITHUB-00E599?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
-
-<hr/>
